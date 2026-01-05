@@ -123,7 +123,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -245,3 +244,5 @@ http-client.private.env.json
 .idea/flaskProject.iml
 .idea/misc.xml
 models
+config.bat
+node_modules

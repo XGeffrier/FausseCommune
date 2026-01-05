@@ -1,6 +1,9 @@
 """
 Ce fichier a pour vocation d'être, en attendant mieux, l'entry point de CF pour faire tourner le "back" (la partie logique)
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import json
 import logging
 import os
